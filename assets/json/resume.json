@@ -8,9 +8,9 @@
     "url": "https://rsnemmen.github.io/",
     "summary": "Computational Science Manager at Helion, working at the intersection of plasma physics, simulation, and experiment in support of fusion energy. Previously 10+ years as an astrophysicist studying black holes, relativistic jets, and accretion flows, combining magnetohydrodynamics, radiative transfer, HPC, and machine learning.",
     "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "WA 98115",
-      "city": "Seattle",
+      //"address": "2712 Broadway St",
+      "postalCode": "WA 98203",
+      "city": "Everett",
       "countryCode": "US",
       "region": "Washington"
     },
@@ -28,7 +28,7 @@
       "position": "Computational Science Manager",
       "url": "https://www.helionenergy.com",
       "startDate": "2026-06-02",
-      "summary": "Leading work at the intersection of plasma physics, simulation, and experiment in support of fusion energy."
+      "summary": "Leading the computational science team at the intersection of simulations and experiment in support of fusion energy."
     },
     {
       "name": "University of Sao Paulo",
