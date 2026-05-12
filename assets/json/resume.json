@@ -1,28 +1,35 @@
 {
   "basics": {
     "name": "Rodrigo Nemmen",
-    "label": "Research Lead & Faculty",
+    "label": "Computational Science Manager",
     "image": "",
     "email": "rsnemmen@icloud.com",
     "phone": "",
     "url": "https://rsnemmen.github.io/",
-    "summary": "As an astrophysicist with 10+ years studying black holes and complex astronomical phenomena, I've developed expertise in computational models and scientific data exploration. ",
+    "summary": "Computational Science Manager at Helion, working at the intersection of plasma physics, simulation, and experiment in support of fusion energy. Previously 10+ years as an astrophysicist studying black holes, relativistic jets, and accretion flows, combining magnetohydrodynamics, radiative transfer, HPC, and machine learning.",
     "location": {
       "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
+      "postalCode": "WA 98115",
+      "city": "Seattle",
       "countryCode": "US",
-      "region": "California"
+      "region": "Washington"
     },
     "profiles": [
       {
         "network": "Twitter",
-        "username": "AlbertEinstein",
-        "url": "https://twitter.com/AlbertEinstein"
+        "username": "nemmen",
+        "url": "https://x.com/nemmen"
       }
     ]
   },
   "work": [
+    {
+      "name": "Helion Energy",
+      "position": "Computational Science Manager",
+      "url": "https://www.helionenergy.com",
+      "startDate": "2026-06-02",
+      "summary": "Leading work at the intersection of plasma physics, simulation, and experiment in support of fusion energy."
+    },
     {
       "name": "University of Sao Paulo",
       "position": "Professor of Astrophysics",
@@ -38,11 +45,11 @@
     },
     {
       "name": "Stanford University",
-      "position": "Research Scientist",
+      "position": "Research Scientist & Visiting Professor",
       "url": "",
       "startDate": "2022-12-7",
       "endDate": "2024-12-7",
-      "summary": "Carried out research in high-energy astrophysics and machine learning, working with Professor Roger Blandford"
+      "summary": "Research at KIPAC (Kavli Institute for Particle Astrophysics and Cosmology) in high-energy astrophysics and machine learning, working with Professor Roger Blandford."
     },
     {
       "name": "NASA Goddard Space Flight Center",
@@ -198,7 +205,16 @@
       "name": "Physics",
       "level": "Master",
       "icon": "fa-solid fa-atom",
-      "keywords": ["Nonlinear systems", "General relativity", "Fluid dynamics", "Computational simulations"]
+      "keywords": [
+        "Plasma physics",
+        "Magnetohydrodynamics",
+        "Radiative transfer",
+        "Nonlinear systems",
+        "General relativity",
+        "Fluid dynamics",
+        "Computational simulations",
+        "High-performance computing"
+      ]
     }
   ],
   "languages": [
