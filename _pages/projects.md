@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Portfolio of computational science and ML projects.
+description: Very limited sample of my computational science or ML projects.
 nav: true
 nav_order: 3
 dropdown: true
