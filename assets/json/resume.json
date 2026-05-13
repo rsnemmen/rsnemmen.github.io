@@ -35,18 +35,15 @@
       "position": "Professor of Astrophysics",
       "url": "https://rodrigonemmen.com",
       "startDate": "2014-04-01",
-      "endDate": "2025-03-01",
-      "summary": "",
-      "highlights": [
-        "Led teams of 5 to 10 data and computational scientists in ML, predictive modeling and simulation projects. I oversee our research goals, core strategies and data science roadmap."
-      ]
+      "endDate": "2026-06-01",
+      "summary": "Led teams of 5 to 10 computational and data scientists in predictive modeling and simulation projects applied to astrophysics. I oversaw our research goals, core strategies and science roadmap."
       //"Conceptualized and spearheaded the training of a TensorFlow deep learning model on an image dataset representing astrophysical gas dynamics, resulting in forecasting 10,000x faster than traditional methods.",
       //"Devised and led the deployment strategy of a deep learning model for astronomical spectra, accelerating predictions from input parameters by 1000x and enabling Bayesian inference with Markov chain Monte Carlo."]
     },
     {
       "name": "Stanford University",
       "position": "Research Scientist & Visiting Professor",
-      "url": "",
+      "url": "https://kipac.stanford.edu",
       "startDate": "2022-12-7",
       "endDate": "2024-12-7",
       "summary": "Research at KIPAC (Kavli Institute for Particle Astrophysics and Cosmology) in high-energy astrophysics and machine learning, working with Professor Roger Blandford."
@@ -54,7 +51,7 @@
     {
       "name": "NASA Goddard Space Flight Center",
       "position": "NASA Postdoctoral Fellow",
-      "url": "",
+      "url": "https://www.nasa.gov/goddard/",
       "startDate": "2010-08-10",
       "endDate": "2014-03-01",
       "summary": "",
