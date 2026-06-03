@@ -224,7 +224,12 @@ ninja.data = [{
             },},{id: "news-invited-review-talk-at-agn-redemption-conference-zihuatanejo",
           title: 'Invited review talk at AGN Redemption conference, Zihuatanejo.',
           description: "",
-          section: "News",},{id: "projects-customer-churn",
+          section: "News",},{id: "news-joining-helion-as-computational-science-manager",
+          title: 'Joining Helion as Computational Science Manager',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-06-02-announcement_helion/";
+            },},{id: "projects-customer-churn",
           title: 'Customer Churn',
           description: "Identify customer churn with over 80% accuracy using XGBoost",
           section: "Projects",handler: () => {
