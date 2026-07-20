@@ -8,12 +8,15 @@ category: misc
 github: https://github.com/rsnemmen/fastapi-model
 ---
 
-<div class="alert alert-info"><h4>Executive Summary</h4><p>
+<aside class="card p-3 mb-3">
+<h4>Executive Summary</h4>
+<p>
 The ability to operationalize a machine-learning model is just as important as the
 model itself. In this mini-project I demonstrate how a trained XGBoost classifier
 (taken from my <a href="https://rsnemmen.github.io/projects/1_churn/">Customer Churn</a> case study) can be
 (1) wrapped behind a FastAPI service and (2) containerized with Docker, ready to be shipped to Google Cloud.
-</p></div>
+</p>
+</aside>
 
 > “A model that never leaves the notebook never creates value.”
 

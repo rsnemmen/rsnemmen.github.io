@@ -8,9 +8,12 @@ category: ai
 github: https://github.com/black-hole-group/fno-vortex/tree/dev
 ---
 
-<div class="alert alert-info"><h4>Executive Summary</h4><p>
+<aside class="card p-3 mb-3">
+<h4>Executive Summary</h4>
+<p>
 This project implements a PyTorch Fourier Neural Operator surrogate for magnetized plasma simulations. The current development branch trains 3D FNO models on Idefix simulations of the Orszag-Tang vortex, a canonical benchmark for compressible magnetohydrodynamic turbulence. Given a short window of simulation frames plus physical parameters, the model predicts the future evolution of density, velocity, and magnetic-field components on a 128x128 grid.
-</p></div>
+</p>
+</aside>
 
 Neural operator surrogates are useful when physics simulations are accurate but expensive. In this project, the FNO learns a mapping from initial plasma states and transport coefficients to future MHD states, making it possible to explore simulation behavior faster than running a full numerical solver for every parameter choice.
 

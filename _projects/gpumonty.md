@@ -8,9 +8,12 @@ category: astrophysics
 github: https://github.com/black-hole-group/gpumonty
 ---
 
-<div class="alert alert-info"><h4>Executive Summary</h4><p>
+<aside class="card p-3 mb-3">
+<h4>Executive Summary</h4>
+<p>
 GPUmonty is a CUDA/C GPU-accelerated relativistic Monte Carlo radiative transfer code for simulating spectra from accreting black holes. This is a group effort developed with Pedro Motta and collaborators. It follows photon packets, or superphotons, through curved spacetime around black holes and models synchrotron emission, geodesic propagation, Compton scattering, and spectra seen from different viewing angles.
-</p></div>
+</p>
+</aside>
 
 GPUmonty was built to make black hole spectral modeling faster. The project grew from joint work with Pedro Motta and the black hole group, and is based on the Monte Carlo methods used in `grmonty` and `igrmonty`. It moves the most expensive photon generation, tracking, and scattering calculations onto NVIDIA GPUs. In benchmark tests, this gives roughly an order-of-magnitude speedup compared with CPU-based workflows while preserving the physics needed for multiwavelength spectra.
 

@@ -7,9 +7,12 @@ importance: 1
 category: astrophysics
 ---
 
-<div class="alert alert-info"><h4>Executive Summary</h4><p>
+<aside class="card p-3 mb-3">
+<h4>Executive Summary</h4>
+<p>
 This project studies how a cold, truncated thin disk and a hot X-ray-emitting corona can emerge naturally in simulations of accreting stellar-mass black holes. We used two-dimensional hydrodynamical simulations with radiative cooling to model accretion flows in X-ray binaries, varying the mass accretion rate across the range relevant for hard-state systems. The simulations show that as the accretion rate increases, the corona contracts and the inner edge of the thin disk moves closer to the black hole.
-</p></div>
+</p>
+</aside>
 
 Black hole X-ray binaries cycle between hard and soft spectral states. In the hard state, observations are commonly interpreted with a geometry in which a hot corona coexists with a colder thin disk whose inner edge is truncated away from the event horizon. The physics that forms the corona, sets the truncation radius, and drives the hard-to-soft transition is still debated.
 

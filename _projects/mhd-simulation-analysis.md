@@ -8,9 +8,12 @@ category: astrophysics
 github: https://github.com/black-hole-group/mickey
 ---
 
-<div class="alert alert-info"><h4>Executive Summary</h4><p>
+<aside class="card p-3 mb-3">
+<h4>Executive Summary</h4>
+<p>
 This project is a Python analysis package for magnetohydrodynamic simulation workflows. I developed and maintained it to support team-wide post-processing, diagnostic parsing, coordinate transformations, and visualization of PLUTO simulation outputs. The package turned repeated analysis tasks into reusable tools for reading dumps, computing physical diagnostics, and producing publication-ready views of accretion-flow simulations.
-</p></div>
+</p>
+</aside>
 
 Large MHD simulation campaigns produce many output files, derived quantities, and diagnostic plots. This toolkit was built to make that workflow less manual: simulation data could be loaded through `pyPLUTO`, converted into convenient analysis objects, and passed through shared routines for plotting, regridding, and measuring accretion-flow properties.
 

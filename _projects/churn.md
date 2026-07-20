@@ -8,9 +8,12 @@ category: ai
 github: https://github.com/rsnemmen/telco-churn
 ---
 
-<div class="alert alert-info"><h4>Executive Summary</h4><p>
+<aside class="card p-3 mb-3">
+<h4>Executive Summary</h4>
+<p>
 Horizon is a fictitious large telecommunications company operating in California. Customer churn is costing Horizon approximately 60M dollars annually in lost revenue. I developed a XGBoost model that identified at-risk customers with 83% accuracy, enabling targeted retention campaigns that can reduce monthly churn. This solution incorporated both usage patterns and customer service interaction data, providing actionable insights for the retention team.
-</p></div>
+</p>
+</aside>
 
 <!--
 Data and analysis: Dropbox/codes/jupyter/data-science/kaggle/telco-customer-churn

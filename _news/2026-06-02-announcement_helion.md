@@ -16,7 +16,7 @@ I am grateful for the years I spent in academia, for my students and collaborato
 
 Let’s go change the future of energy.
 
-----
+---
 
 🇧🇷 Hoje, tenho a enorme alegria de compartilhar que estou iniciando um novo capítulo como Gerente de Modelagem Computacional na Helion.
 

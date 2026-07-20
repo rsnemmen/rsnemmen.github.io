@@ -8,9 +8,12 @@ category: ai
 github: https://github.com/rsnemmen/rank-clippies
 ---
 
-<div class="alert alert-info"><h4>Executive Summary</h4><p>
+<aside class="card p-3 mb-3">
+<h4>Executive Summary</h4>
+<p>
 Robust LLM Benchmark Aggregation is a statistical ranking system for comparing frontier language models across heterogeneous public leaderboards. The project normalizes model ranks into percentiles, aggregates them with robust statistics, groups statistically similar models into tiers, and compares performance against relative cost. The live rankings and interactive charts are published at <a href="https://rsnemmen.github.io/rank-clippies/">rank-clippies</a>, with methodology summarized on this site.
-</p></div>
+</p>
+</aside>
 
 The LLM ecosystem changes quickly, and individual leaderboards only capture part of model behavior. Coding benchmarks, human preference arenas, terminal-agent tasks, and codebase question-answering tests all measure different capabilities. This project combines those signals into a practical decision framework for model selection.
 
