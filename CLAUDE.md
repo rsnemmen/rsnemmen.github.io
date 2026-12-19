@@ -22,15 +22,15 @@ For build commands, Prettier rules (print width 150), pre-commit hooks, SCSS str
 
 ## Custom Jekyll plugins (`_plugins/`)
 
-| Plugin                        | Purpose                                       |
-| ----------------------------- | --------------------------------------------- |
-| `external-posts.rb`           | Fetches posts from Bear blog RSS feeds        |
-| `google-scholar-citations.rb` | Pulls citation counts                         |
-| `inspirehep-citations.rb`     | Inspire HEP integration                       |
-| `details.rb`                  | Collapsible `<details>` sections in Markdown  |
-| `file-exists.rb`              | Liquid tag for checking optional file paths   |
-| `hide-custom-bibtex.rb`       | Filters custom BibTeX fields before rendering |
-| `remove-accents.rb`           | Liquid filter for accent-insensitive matching |
+| Plugin                        | Purpose                                                          |
+| ----------------------------- | ---------------------------------------------------------------- |
+| `bear_feed_user_agent.rb`     | Patches `al_ext_posts` to send a browser User-Agent to Bear Blog |
+| `google-scholar-citations.rb` | Pulls citation counts                                            |
+| `inspirehep-citations.rb`     | Inspire HEP integration                                          |
+| `details.rb`                  | Collapsible `<details>` sections in Markdown                     |
+| `file-exists.rb`              | Liquid tag for checking optional file paths                      |
+| `hide-custom-bibtex.rb`       | Filters custom BibTeX fields before rendering                    |
+| `remove-accents.rb`           | Liquid filter for accent-insensitive matching                    |
 
 These repo-specific helpers are used in bibliography rendering, optional include hooks, and content cleanup, so prefer reusing them over adding duplicate Liquid logic.
 
@@ -66,7 +66,7 @@ The `_pages/llm-ranking.md` page is updated regularly (roughly monthly).
 
 ## Deployment
 
-`.github/workflows/deploy.yml` builds on push to `main`/`master`, pull requests, and manual dispatch, then deploys only for non-PR runs. It uses Ruby 3.3.5, Python 3.13, installs ImageMagick, sets `JEKYLL_ENV=production`, runs `bundle exec jekyll build`, and then PurgeCSS.
+`.github/workflows/deploy.yml` builds on push to `main`/`master`, pull requests, manual dispatch, and a weekly schedule (Mondays), then deploys only for non-PR runs. The weekly run refreshes external Bear Blog posts. It uses Ruby 3.3.5, Python 3.13, installs ImageMagick, sets `JEKYLL_ENV=production`, runs `bundle exec jekyll build`, and then PurgeCSS.
 
 Other notable automation:
 

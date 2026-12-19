@@ -1,6 +1,8 @@
 name: Deploy site
 
 on:
+  schedule:
+    - cron: "0 6 * * 1" # Weekly on Monday to pick up new Bear Blog posts
   push:
     branches:
       - master
