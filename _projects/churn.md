@@ -57,8 +57,11 @@ Data for a fictional company for Q3, with numbers taken to be representative of 
 
 1. **Data Preprocessing**: Converted 10 categorical features using ordinal encoder.
 1. **Exploratory Analysis**: Identified where churn is concentrated and strong correlations between number of referrals, type of contract, monthly charge and churn.
+
 <!--2. **Feature Engineering**: Created 14 derived features including service call frequency, payment irregularity scores, and usage volatility metrics-->
+
 1. **Model Selection**: Evaluated logistic regression (baseline), random forest, and gradient boosting models on validation set.
+
 <!--4. **Hyperparameter Tuning**: Used Bayesian optimization to tune the gradient boosting model, improving F1 score by 0.07-->
 
 ## Key Insights & Findings

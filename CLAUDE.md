@@ -66,7 +66,7 @@ The `_pages/llm-ranking.md` page is updated regularly (roughly monthly).
 
 ## Deployment
 
-`.github/workflows/deploy.yml` builds on push to `main`/`master`, pull requests, manual dispatch, and a weekly schedule (Mondays), then deploys only for non-PR runs. The weekly run refreshes external Bear Blog posts. It uses Ruby 3.3.5, Python 3.13, installs ImageMagick, sets `JEKYLL_ENV=production`, runs `bundle exec jekyll build`, and then PurgeCSS.
+`.github/workflows/deploy.yml` builds on push to `main`/`master`, pull requests, manual dispatch, and a weekly schedule (Mondays), then deploys only for non-PR runs. The weekly run refreshes external Bear Blog posts. It uses Ruby 3.3.x, Python 3.13, installs ImageMagick, sets `JEKYLL_ENV=production`, runs `bundle exec jekyll build`, and then PurgeCSS.
 
 Other notable automation:
 
